@@ -1,0 +1,377 @@
+{
+    "combattants": [
+        {
+            "identite": {
+                "nom": "Brutus Maximus",
+                "portrait": "",
+                "taille": "Très petite",
+                "type": "Dragon",
+                "zone": "Etage 1",
+                "sousZone": "Cavernes englouties"
+            },
+            "statistiques": {
+                "classeArmure": 15,
+                "pointsVie": {
+                    "actuels": 30,
+                    "maximum": 30
+                },
+                "vitesse": {
+                    "sol": 50,
+                    "souterraine": 20,
+                    "escalade": "",
+                    "vol": "",
+                    "nage": ""
+                }
+            },
+            "caracteristiques": {
+                "FOR": 12,
+                "DEX": 17,
+                "CON": 15,
+                "INT": 8,
+                "SAG": 4,
+                "CHA": 6
+            },
+            "informations": {
+                "jetsSauvegarde": "",
+                "competences": "",
+                "vulnerabilites": "",
+                "immunites": "",
+                "sens": "",
+                "langages": ""
+            },
+            "traitsPassifs": [
+                {
+                    "nom": "",
+                    "description": ""
+                }
+            ],
+            "reactions": [
+                {
+                    "nom": "",
+                    "description": ""
+                }
+            ],
+            "actions": [
+                {
+                    "nom": "Attaque 1",
+                    "description": "Coup d'épée 1d20+5 \nDégâts 2d8+4"
+                }
+            ],
+            "capacitesLegendaires": [
+                {
+                    "nom": "",
+                    "description": ""
+                }
+            ],
+            "effetsRegionaux": [
+                {
+                    "nom": "",
+                    "description": ""
+                }
+            ],
+            "equipements": [],
+            "equipement": [
+                {
+                    "nom": "",
+                    "description": ""
+                }
+            ]
+        },
+        {
+            "identite": {
+                "nom": "Sylvara, gardienne des racines",
+                "portrait": "",
+                "taille": "Grande",
+                "type": "Plante",
+                "zone": "Etage 1",
+                "sousZone": "Jardins corrompus"
+            },
+            "statistiques": {
+                "classeArmure": 17,
+                "pointsVie": {
+                    "actuels": 68,
+                    "maximum": 85
+                },
+                "vitesse": {
+                    "sol": 30,
+                    "souterraine": "",
+                    "escalade": 20,
+                    "vol": "",
+                    "nage": ""
+                }
+            },
+            "caracteristiques": {
+                "FOR": 18,
+                "DEX": 10,
+                "CON": 16,
+                "INT": 12,
+                "SAG": 17,
+                "CHA": 14
+            },
+            "informations": {
+                "jetsSauvegarde": "CON +6, SAG +5",
+                "competences": "Perception +5, Nature +4",
+                "vulnerabilites": "Feu",
+                "immunites": "Empoisonnement",
+                "sens": "Vision dans le noir 18 m",
+                "langages": "Sylvestre, Commun"
+            },
+            "traitsPassifs": [
+                {
+                    "nom": "Peau d'écorce",
+                    "description": "La gardienne bénéficie d'une résistance naturelle aux attaques physiques."
+                },
+                {
+                    "nom": "Racines ancrées",
+                    "description": "Tant qu'elle reste au contact du sol, elle ne peut pas être déplacée contre son gré."
+                }
+            ],
+            "reactions": [
+                {
+                    "nom": "Enchevêtrement défensif",
+                    "description": "Lorsqu'une créature l'attaque au corps à corps, des racines surgissent pour entraver son assaillant."
+                }
+            ],
+            "actions": [
+                {
+                    "nom": "Frappe de branche",
+                    "description": "Attaque au corps à corps : +7 au toucher. Dégâts : 2d8+4 contondants."
+                },
+                {
+                    "nom": "Ronces perforantes",
+                    "description": "Attaque à distance : +5 au toucher, portée 18 m. Dégâts : 3d6+3 perforants."
+                }
+            ],
+            "capacitesLegendaires": [],
+            "effetsRegionaux": [
+                {
+                    "nom": "Végétation hostile",
+                    "description": "Les plantes dans un rayon de 9 m se mettent à entraver les créatures hostiles."
+                }
+            ],
+            "equipements": [],
+            "equipement": []
+        },
+        {
+            "identite": {
+                "nom": "Nox, éclaireur des profondeurs",
+                "portrait": "",
+                "taille": "Petite",
+                "type": "Humanoïde",
+                "zone": "Krei",
+                "sousZone": "La Guilde"
+            },
+            "statistiques": {
+                "classeArmure": 14,
+                "pointsVie": {
+                    "actuels": 22,
+                    "maximum": 22
+                },
+                "vitesse": {
+                    "sol": 35,
+                    "souterraine": "",
+                    "escalade": 20,
+                    "vol": "",
+                    "nage": ""
+                }
+            },
+            "caracteristiques": {
+                "FOR": 8,
+                "DEX": 18,
+                "CON": 11,
+                "INT": 15,
+                "SAG": 14,
+                "CHA": 12
+            },
+            "informations": {
+                "jetsSauvegarde": "DEX +6, INT +4",
+                "competences": "Discrétion +8, Investigation +4, Perception +4",
+                "vulnerabilites": "",
+                "immunites": "",
+                "sens": "Vision dans le noir 18 m",
+                "langages": "Commun, Gobelin"
+            },
+            "traitsPassifs": [
+                {
+                    "nom": "Discrétion naturelle",
+                    "description": "Nox bénéficie d'un avantage aux tests de discrétion lorsqu'il se trouve dans une zone sombre."
+                }
+            ],
+            "reactions": [
+                {
+                    "nom": "Esquive instinctive",
+                    "description": "Nox peut réduire les dégâts d'une attaque qu'il voit arriver."
+                }
+            ],
+            "actions": [
+                {
+                    "nom": "Dague",
+                    "description": "Attaque au corps à corps : +6 au toucher. Dégâts : 1d4+4 perforants."
+                },
+                {
+                    "nom": "Arbalète légère",
+                    "description": "Attaque à distance : +6 au toucher, portée 24/96 m. Dégâts : 1d8+4 perforants."
+                }
+            ],
+            "capacitesLegendaires": [],
+            "effetsRegionaux": [],
+            "equipements": [],
+            "equipement": [
+                {
+                    "nom": "Arbalète légère",
+                    "description": "Une arbalète légère accompagnée de 20 carreaux."
+                },
+                {
+                    "nom": "Dague",
+                    "description": "Une petite dague en acier."
+                }
+            ]
+        },
+        {
+            "identite": {
+                "nom": "Gorvak le Brisé",
+                "portrait": "",
+                "taille": "Très grande",
+                "type": "Géant",
+                "zone": "Etage 1",
+                "sousZone": "Fosses rouges"
+            },
+            "statistiques": {
+                "classeArmure": 18,
+                "pointsVie": {
+                    "actuels": 120,
+                    "maximum": 120
+                },
+                "vitesse": {
+                    "sol": 40,
+                    "souterraine": "",
+                    "escalade": "",
+                    "vol": "",
+                    "nage": 15
+                }
+            },
+            "caracteristiques": {
+                "FOR": 22,
+                "DEX": 9,
+                "CON": 20,
+                "INT": 7,
+                "SAG": 11,
+                "CHA": 9
+            },
+            "informations": {
+                "jetsSauvegarde": "FOR +9, CON +8",
+                "competences": "Athlétisme +9, Intimidation +2",
+                "vulnerabilites": "Foudre",
+                "immunites": "",
+                "sens": "Perception passive 10",
+                "langages": "Géant"
+            },
+            "traitsPassifs": [
+                {
+                    "nom": "Constitution colossale",
+                    "description": "Gorvak possède une résistance exceptionnelle aux effets qui cherchent à l'épuiser."
+                }
+            ],
+            "reactions": [],
+            "actions": [
+                {
+                    "nom": "Massue titanesque",
+                    "description": "Attaque au corps à corps : +9 au toucher. Dégâts : 3d10+6 contondants."
+                },
+                {
+                    "nom": "Piétinement",
+                    "description": "Les créatures proches doivent réussir un jet de sauvegarde de DEX DD 16 ou subir 2d8+6 dégâts contondants."
+                }
+            ],
+            "capacitesLegendaires": [
+                {
+                    "nom": "Fureur du géant",
+                    "description": "Gorvak effectue une attaque supplémentaire à la fin du tour d'une autre créature."
+                }
+            ],
+            "effetsRegionaux": [],
+            "equipements": [],
+            "equipement": [
+                {
+                    "nom": "Massue titanesque",
+                    "description": "Une immense massue taillée dans un tronc d'arbre."
+                }
+            ]
+        },
+        {
+            "identite": {
+                "nom": "Aelys, spectre des cristaux",
+                "portrait": "",
+                "taille": "Moyenne",
+                "type": "Mort-vivant",
+                "zone": "Etage 1",
+                "sousZone": "Grotte des Cristaux brisés"
+            },
+            "statistiques": {
+                "classeArmure": 16,
+                "pointsVie": {
+                    "actuels": 45,
+                    "maximum": 45
+                },
+                "vitesse": {
+                    "sol": "",
+                    "souterraine": "",
+                    "escalade": "",
+                    "vol": 40,
+                    "nage": ""
+                }
+            },
+            "caracteristiques": {
+                "FOR": 6,
+                "DEX": 16,
+                "CON": 14,
+                "INT": 17,
+                "SAG": 15,
+                "CHA": 19
+            },
+            "informations": {
+                "jetsSauvegarde": "DEX +5, SAG +4, CHA +6",
+                "competences": "Arcanes +6, Perception +4",
+                "vulnerabilites": "Radiant",
+                "immunites": "Poison",
+                "sens": "Vision dans le noir 36 m",
+                "langages": "Commun, Abyssal"
+            },
+            "traitsPassifs": [
+                {
+                    "nom": "Corps spectral",
+                    "description": "Aelys peut traverser les créatures et les objets comme s'il s'agissait de terrains difficiles."
+                },
+                {
+                    "nom": "Aura glaciale",
+                    "description": "Les créatures qui commencent leur tour à moins de 3 m d'Aelys subissent 1d4 dégâts de froid."
+                }
+            ],
+            "reactions": [
+                {
+                    "nom": "Déphasage",
+                    "description": "Aelys devient intangible jusqu'au début de son prochain tour, réduisant les dégâts des attaques physiques."
+                }
+            ],
+            "actions": [
+                {
+                    "nom": "Toucher spectral",
+                    "description": "Attaque au corps à corps : +7 au toucher. Dégâts : 2d6+4 nécrotiques."
+                },
+                {
+                    "nom": "Éclat cristallin",
+                    "description": "Attaque à distance : +6 au toucher, portée 18 m. Dégâts : 3d8+3 de force."
+                }
+            ],
+            "capacitesLegendaires": [],
+            "effetsRegionaux": [
+                {
+                    "nom": "Résonance cristalline",
+                    "description": "Les cristaux dans un rayon de 12 m vibrent et produisent une résonance qui perturbe les créatures vivantes."
+                }
+            ],
+            "equipements": [],
+            "equipement": []
+        }
+    ]
+}
