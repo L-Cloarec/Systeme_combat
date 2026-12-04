@@ -1,0 +1,1473 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Mode Combat</title>
+
+<link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+>
+
+    <!-- Feuille de style -->
+    <link rel="stylesheet" href="css/mode_combat_mise_en_page_v2.css">
+
+
+</head>
+
+<body>
+    <main class="mode_combat">
+        <div class = "conteneur_zones_1_4">
+            <section class="zone_1">
+                <div class="bloc_liste_combattants_initiative">
+                </div>
+                <div class="bloc_ajouter_combattant">
+                    <button type="button" class="bouton_ajouter_combattant">
+                        + AJOUTER UN COMBATTANT
+                    </button>
+                </div>
+            </section>
+
+            <section class="zone_2">
+                <button type="button" class="bouton_zone secondaire initiative">
+                    INITIATIVE
+                </button>
+            </section>
+
+            <section class="zone_3">
+                <button type="button" class="bouton_zone secondaire bibliotheque">
+                    BIBLIOTHÈQUE
+                </button>
+            </section>
+
+            <section class="zone_4">
+                <div class="conteneur_vues_zone_4">
+                    <div class="vue_feuille_combattant">
+                        <div class="bloc_feuille_combattant">
+
+                            <div class="colonne_gauche_combattant">
+                                <div class="identite_combattant">
+
+                                    <div class="portrait_combattant">
+                                        <img class="image_portrait_combattant" src="" alt="">
+                                    </div>
+
+                                    <div class="informations_combattant">
+                                        <div class="details_combattant">
+                                            <div class="nom_combattant">
+                                                <span class="nom-combattant">Nom du Combattant</span>
+                                            </div>
+                                            <div class="ligne_details_combattant">
+                                                <div class="taille_combattant">
+                                                    <span class="valeur-taille">Moyenne</span>
+                                                    <span class="separateur-details">,</span>
+                                                    <span class="valeur-type">Humanoïde</span>
+                                                </div>
+                                            </div>
+                                            <div class="ligne_details_combattant">
+                                                <div class="zone_combattant">
+                                                    <span class="valeur-zone">Faerûn</span>
+                                                    <span class="separateur-details zone"> -- </span>
+                                                    <span class="valeur-sous-zone">Côte des Épées</span>
+                                                </div>
+                                            </div>
+
+                                            <div class="statistiques_combattant">
+                                                <div class="ligne_statistique_combattant">
+                                                    <span class="nom_statistique">Classe d'armure :</span>
+                                                    <input
+                                                        type="number"
+                                                        class="valeur_statistique classe_armure"
+                                                        value="15"
+                                                    >
+                                                </div>
+                                                <div class="ligne_statistique_combattant points_vie_feuille_combattant">
+                                                    <span class="nom_statistique">Points de vie :</span>
+                                                        <input
+                                                            type="number"
+                                                            class="valeur_statistique points_vie_feuille_combattant actuels"
+                                                            value="24"
+                                                        >
+                                                    <span class="separateur-points_de_vie zone">/</span>
+                                                        <input
+                                                            type="number"
+                                                            class="valeur_statistique points_vie_feuille_combattant maximale"
+                                                            value="32"
+                                                        >
+                                                </div>
+                                                <div class="ligne_statistique_combattant ligne_vitesse_combattant">
+                                                    <span class="nom_statistique">Vitesse :</span>
+
+                                                    <span class="nom-vitesse">Sol</span>
+                                                    <input type="number" class="valeur_vitesse vitesse-sol" value="30">
+                                                    <span class="unite-vitesse">f.</span>
+
+                                                    <span class="nom-vitesse">Fouille</span>
+                                                    <input type="number" class="valeur_vitesse vitesse-souterraine" value="15">
+                                                    <span class="unite-vitesse">f.</span>
+
+                                                    <span class="nom-vitesse">Esc.</span>
+                                                    <input type="number" class="valeur_vitesse vitesse-escalade" value="20">
+                                                    <span class="unite-vitesse">f.</span>
+
+                                                    <span class="nom-vitesse">Vol</span>
+                                                    <input type="number" class="valeur_vitesse vitesse-vol" value="10">
+                                                    <span class="unite-vitesse">f.</span>
+
+                                                    <span class="nom-vitesse">Nage</span>
+                                                    <input type="number" class="valeur_vitesse vitesse-nage" value="20">
+                                                    <span class="unite-vitesse">f.</span>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="bloc_caracteristiques_combattant">
+                                    <div class="caracteristique_combattant">
+                                        <span class="nom-caracteristique">CON</span>
+                                        <input type="number" class="valeur-caracteristique" value="10">
+                                        <span class="modificateur-caracteristique">(+0)</span>
+                                    </div>
+                                    <div class="caracteristique_combattant">
+                                        <span class="nom-caracteristique">FOR</span>
+                                        <input type="number" class="valeur-caracteristique" value="10">
+                                        <span class="modificateur-caracteristique">(+0)</span>
+                                    </div>
+                                    <div class="caracteristique_combattant">
+                                        <span class="nom-caracteristique">DEX</span>
+                                        <input type="number" class="valeur-caracteristique" value="10">
+                                        <span class="modificateur-caracteristique">(+0)</span>
+                                    </div>
+                                    <div class="caracteristique_combattant">
+                                        <span class="nom-caracteristique">INT</span>
+                                        <input type="number" class="valeur-caracteristique" value="10">
+                                        <span class="modificateur-caracteristique">(+0)</span>
+                                    </div>
+                                    <div class="caracteristique_combattant">
+                                        <span class="nom-caracteristique">CHA</span>
+                                        <input type="number" class="valeur-caracteristique" value="10">
+                                        <span class="modificateur-caracteristique">(+0)</span>
+                                    </div>
+                                    <div class="caracteristique_combattant">
+                                        <span class="nom-caracteristique">SAG</span>
+                                        <input type="number" class="valeur-caracteristique" value="10">
+                                        <span class="modificateur-caracteristique">(+0)</span>
+                                    </div>
+                                </div>
+
+                                <div class="contenu_gauche_combattant">
+                                    <div class="bloc_information_combattant">
+                                        <div class="information_combattant">
+                                            <span class="nom-information">Jets de sauvegarde :</span>
+                                            <span class="valeur-information" data-jets-interactifs="sauvegarde">CON +4, FOR +2, SAG +5</span>
+                                        </div>
+                                    </div>
+                                    <div class="bloc_information_combattant">
+                                        <div class="information_combattant">
+                                            <span class="nom-information">Compétences :</span>
+                                            <span class="valeur-information" data-jets-interactifs="competence">Athlétisme +5, Discrétion +4</span>
+                                        </div>
+                                    </div>
+                                    <div class="bloc_information_combattant">
+                                        <div class="information_combattant">
+                                            <span class="nom-information">Vulnérabilités :</span>
+                                            <span class="valeur-information">Feu, Froid, Foudre</span>
+                                        </div>
+                                    </div>
+
+                                    <div class="bloc_information_combattant">
+                                        <div class="information_combattant">
+                                            <span class="nom-information">Résistance :</span>
+                                            <span class="valeur-information">Feu</span>
+                                        </div>
+                                    </div>
+
+                                    <div class="bloc_information_combattant">
+                                        <div class="information_combattant">
+                                            <span class="nom-information">Immunités :</span>
+                                            <span class="valeur-information">Poison</span>
+                                        </div>
+                                    </div>
+
+                                    <div class="bloc_information_combattant">
+                                        <div class="information_combattant">
+                                            <span class="nom-information">Sens :</span>
+                                            <span class="valeur-information">Vision dans le noir 18 m</span>
+                                        </div>
+                                    </div>
+
+                                    <div class="bloc_information_combattant">
+                                        <div class="information_combattant">
+                                            <span class="nom-information">Langages :</span>
+                                            <span class="valeur-information">Commun, Elfique</span>
+                                        </div>
+                                    </div>
+                                    <div class="titre_section_combattant" data-categorie="traitsPassifs">
+                                    </div>
+                                        <div class="bloc_element_combattant">
+                                            <div class="nom_element_combattant">
+                                                Résistance à la magie.
+                                            </div>
+                                            <div class="description_element_combattant">
+                                                Le combattant bénéficie d'un avantage aux jets de sauvegarde contre les sorts et autres effets magiques.
+                                            </div>
+                                        </div>
+                                    <div class="titre_section_combattant" data-categorie="reactions">
+                                        RÉACTIONS
+                                    </div>
+                                    <div class="bloc_element_combattant">
+                                        <span class="nom_element_combattant">Parade.</span>
+                                        <span class="description_element_combattant">
+                                            Le combattant augmente sa classe d'armure de 2 contre une attaque de corps à corps qui devrait le toucher.
+                                        </span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="corps_combattant">
+                                <div class="contenu_corps_combattant">
+                                    <div class="titre_section_combattant" data-categorie="actions">
+                                        ACTIONS
+                                    </div>
+                                        <div class="bloc_element_combattant">
+                                            <span class="nom_element_combattant">Attaques multiples.</span>
+                                            <span class="description_element_combattant">
+                                                Le combattant effectue deux attaques lorsqu'il utilise l'action Attaquer.
+                                            </span>
+                                        </div>
+                                        <div class="bloc_element_combattant">
+                                            <span class="nom_element_combattant">Épée longue.</span>
+                                            <span class="description_element_combattant">
+                                                Attaque au corps à corps : +5 au toucher, allonge 1,50 m, une cible.
+                                                Dégâts : 1d8 + 3 tranchants.
+                                            </span>
+                                        </div>
+
+                                        <div class="bloc_element_combattant">
+                                            <span class="nom_element_combattant">Souffle ardent (2/jour).</span>
+                                            <span class="description_element_combattant">
+                                                Le combattant exhale un souffle de feu dans un cône de 4,50 m.
+                                            </span>
+                                        </div>
+
+                                        <div class="bloc_element_combattant">
+                                            <span class="nom_element_combattant">Regard pétrifiant (Recharge 5-6).</span>
+                                            <span class="description_element_combattant">
+                                                Le combattant tente de pétrifier une créature qu'il peut voir.
+                                            </span>
+                                        </div>
+                                        <div class="bloc_element_combattant">
+                                            <span class="nom_element_combattant">Explosion arcanique (Recharge après un court ou long repos).</span>
+                                            <span class="description_element_combattant">
+                                                Le combattant libère une puissante explosion d'énergie magique autour de lui.
+                                            </span>
+                                        </div>
+                                        <div class="titre_section_combattant" data-categorie="capacitesLegendaires">
+                                            COMBATTANT LÉGENDAIRE
+                                        </div>
+
+                                        <div class="bloc_element_combattant">
+                                            <span class="nom_element_combattant">Attaque légendaire.</span>
+                                            <span class="description_element_combattant">
+                                                Le combattant effectue une attaque supplémentaire à la fin du tour d'une autre créature.
+                                            </span>
+                                        </div>
+
+                                        <div class="bloc_element_combattant">
+                                            <span class="nom_element_combattant">Action d'antre.</span>
+                                            <span class="description_element_combattant">
+                                                Le combattant utilise les pouvoirs de son antre pour modifier l'environnement.
+                                            </span>
+                                        </div>
+                                        <div class="titre_section_combattant" data-categorie="effetsRegionaux">
+                                            EFFETS RÉGIONAUX
+                                        </div>
+
+                                        <div class="bloc_element_combattant">
+                                            <span class="nom_element_combattant">Présence oppressante.</span>
+                                            <span class="description_element_combattant">
+                                                La région entourant le combattant est imprégnée de son énergie et provoque des phénomènes étranges.
+                                            </span>
+                                        </div>
+                                        <div class="titre_section_combattant" data-categorie="equipement">
+                                            ÉQUIPEMENTS
+                                        </div>
+
+                                        <div class="bloc_element_combattant">
+                                            <span class="nom_element_combattant">Inventaire.</span>
+                                            <span class="description_element_combattant">
+                                                Épée longue, bouclier, armure de plaques, sac de voyage.
+                                            </span>
+                                        </div>
+
+                                        <div class="bloc_element_combattant">
+                                            <span class="nom_element_combattant">Essence.</span>
+                                            <span class="description_element_combattant">
+                                                Une essence magique de feu.
+                                            </span>
+                                        </div>
+                                </div>
+                            </div> 
+                            
+                        </div>
+                    </div>
+
+
+
+                    <div class="vue_bibliotheque_combattants">
+
+                        <div class="boutons_bibliotheque_combattants">
+
+                            <button type="button" class="bouton_creer_combattant">
+                                CRÉER UN COMBATTANT
+                            </button>
+
+                            <button type="button" class="bouton_modifier_combattant">
+                                MODIFIER UN COMBATTANT
+                            </button>
+
+                            <button type="button" class="bouton_liste_combattants">
+                                LISTE DES COMBATTANTS
+                            </button>
+                        </div>
+                    </div>
+
+
+                    <div class="vue_liste_combattants">
+                        <h3 class="titre_liste_combattants">
+                            La Porte Divine : Les Combattants & Créatures
+                        </h3>
+                            <div class="conteneur_liste_combattants">
+
+                                <div class="groupe_zone_combattants">
+
+                                    <h3 class="titre_zone_combattants">Krei</h3>
+
+                                    <div class="groupe_sous_zone_combattants">
+
+                                        <h4 class="titre_sous_zone_combattants">La Garde</h4>
+
+                                        <div class="liste_combattants_sous_zone">
+                                        </div>
+
+                                    </div>
+
+                                </div>
+                            </div>
+
+                            <button type="button" class="bouton_retour_bibliotheque">
+                                RETOUR
+                            </button>
+
+                    </div>
+
+
+                    <div class="vue_creation_combattant">
+                        <div class="bloc_creation_combattant">
+
+                            <div class="colonne_gauche_combattant">
+                                <div class="identite_combattant">
+
+                                    <div class="portrait_combattant">
+                                        <img class="image_portrait_combattant" src="" alt="">
+
+                                        <input
+                                            type="file"
+                                            class="selection_portrait_combattant"
+                                            accept="image/*"
+                                            hidden
+                                        >
+                                    </div>
+
+                                    <div class="informations_combattant">
+
+                                        <div class="details_combattant">
+
+                                            <div class="nom_combattant">
+                                                <input type="text" class="nom-combattant" placeholder="Nom du combattant">
+                                            </div>
+
+                                            <div class="ligne_details_combattant">
+                                                <div class="taille_combattant">
+                                                    <select class="valeur-taille">
+                                                        <option value="" disabled selected>Taille</option>
+                                                        <option value="Très petite">Très petite</option>
+                                                        <option value="Petite">Petite</option>
+                                                        <option value="Moyenne">Moyenne</option>
+                                                        <option value="Grande">Grande</option>
+                                                        <option value="Très grande">Très grande</option>
+                                                        <option value="Gigantesque">Gigantesque</option>
+                                                    </select>
+                                                    <span class="separateur-details">,</span>
+                                                    <select class="valeur-type">
+                                                        <option value="" disabled selected>Type</option>
+                                                        <option value="Aberration">Aberration</option>
+                                                        <option value="Bête">Bête</option>
+                                                        <option value="Céleste">Céleste</option>
+                                                        <option value="Construction">Construction</option>
+                                                        <option value="Dragon">Dragon</option>
+                                                        <option value="Élémentaire">Élémentaire</option>
+                                                        <option value="Fée">Fée</option>
+                                                        <option value="Fiélon">Fiélon</option>
+                                                        <option value="Géant">Géant</option>
+                                                        <option value="Humanoïde">Humanoïde</option>
+                                                        <option value="Monstruosité">Monstruosité</option>
+                                                        <option value="Vase">Vase</option>
+                                                        <option value="Plante">Plante</option>
+                                                        <option value="Mort-vivant">Mort-vivant</option>
+                                                    </select>
+                                                </div>
+                                            </div>
+
+                                            <div class="ligne_details_combattant">
+                                                <div class="zone_combattant">
+                                                    <select class="valeur-zone">
+                                                        <option value="" disabled selected>Zone</option>
+                                                        <option value="Krei">Krei</option>
+                                                        <option value="Etage 1">Étage 1</option>
+                                                    </select>
+                                                    <span class="separateur-details zone"> , </span>
+                                                    <select class="valeur-sous-zone" disabled>
+                                                        <option value="" selected>Sous-zone</option>
+                                                    </select>
+                                                </div>
+                                            </div>
+
+                                        </div>
+
+                                        <div class="statistiques_combattant">
+
+                                            <div class="ligne_statistique_combattant">
+                                                <span class="nom_statistique">Classe d'armure :</span>
+                                                <input type="number" class="valeur_statistique classe_armure">
+                                            </div>
+
+                                            <div class="ligne_statistique_combattant points_vie_feuille_combattant">
+                                                <span class="nom_statistique">Points de vie :</span>
+                                                <input type="number" class="valeur_statistique points_vie_feuille_combattant actuels">
+                                                <span class="separateur-points_de_vie zone">/</span>
+                                                <input type="number" class="valeur_statistique points_vie_feuille_combattant maximale">
+                                            </div>
+
+                                            <div class="ligne_statistique_combattant ligne_vitesse_combattant">
+                                                <span class="nom_statistique">Vitesse :</span>
+
+                                                <span class="nom-vitesse">Sol</span>
+                                                <input type="number" class="valeur_vitesse vitesse-sol">
+                                                <span class="unite-vitesse">f.</span>
+
+                                                <span class="nom-vitesse">Fouille</span>
+                                                <input type="number" class="valeur_vitesse vitesse-souterraine">
+                                                <span class="unite-vitesse">f.</span>
+
+                                                <span class="nom-vitesse">Esc.</span>
+                                                <input type="number" class="valeur_vitesse vitesse-escalade">
+                                                <span class="unite-vitesse">f.</span>
+
+                                                <span class="nom-vitesse">Vol</span>
+                                                <input type="number" class="valeur_vitesse vitesse-vol">
+                                                <span class="unite-vitesse">f.</span>
+
+                                                <span class="nom-vitesse">Nage</span>
+                                                <input type="number" class="valeur_vitesse vitesse-nage">
+                                                <span class="unite-vitesse">f.</span>
+                                            </div>
+
+                                        </div>
+                                    </div>
+
+                                </div>
+
+                                <div class="bloc_caracteristiques_combattant">
+
+                                    <div class="caracteristique_combattant">
+                                        <span class="nom-caracteristique">CON</span>
+                                        <input type="number" class="valeur-caracteristique">
+                                        <span class="modificateur-caracteristique">(+0)</span>
+                                    </div>
+
+                                    <div class="caracteristique_combattant">
+                                        <span class="nom-caracteristique">FOR</span>
+                                        <input type="number" class="valeur-caracteristique">
+                                        <span class="modificateur-caracteristique">(+0)</span>
+                                    </div>
+
+                                    <div class="caracteristique_combattant">
+                                        <span class="nom-caracteristique">DEX</span>
+                                        <input type="number" class="valeur-caracteristique">
+                                        <span class="modificateur-caracteristique">(+0)</span>
+                                    </div>
+
+                                    <div class="caracteristique_combattant">
+                                        <span class="nom-caracteristique">INT</span>
+                                        <input type="number" class="valeur-caracteristique">
+                                        <span class="modificateur-caracteristique">(+0)</span>
+                                    </div>
+
+                                    <div class="caracteristique_combattant">
+                                        <span class="nom-caracteristique">CHA</span>
+                                        <input type="number" class="valeur-caracteristique">
+                                        <span class="modificateur-caracteristique">(+0)</span>
+                                    </div>
+
+                                    <div class="caracteristique_combattant">
+                                        <span class="nom-caracteristique">SAG</span>
+                                        <input type="number" class="valeur-caracteristique">
+                                        <span class="modificateur-caracteristique">(+0)</span>
+                                    </div>
+
+                                </div>
+
+                                <div class="contenu_gauche_combattant">
+
+                                    <div class="bloc_information_combattant">
+                                        <div class="information_combattant">
+                                            <span class="nom-information">Jets de sauvegarde :</span>
+                                            <input type="text" class="valeur-information">
+                                        </div>
+                                    </div>
+
+                                    <div class="bloc_information_combattant">
+                                        <div class="information_combattant">
+                                            <span class="nom-information">Compétences :</span>
+                                            <input type="text" class="valeur-information">
+                                        </div>
+                                    </div>
+
+                                    <div class="bloc_information_combattant">
+                                        <div class="information_combattant">
+                                            <span class="nom-information">Vulnérabilités :</span>
+                                            <input type="text" class="valeur-information">
+                                        </div>
+                                    </div>
+
+                                    <div class="bloc_information_combattant">
+                                        <div class="information_combattant">
+                                            <span class="nom-information">Résistance :</span>
+                                            <input type="text" class="valeur-information">
+                                        </div>
+                                    </div>
+
+                                    <div class="bloc_information_combattant">
+                                        <div class="information_combattant">
+                                            <span class="nom-information">Immunités :</span>
+                                            <input type="text" class="valeur-information">
+                                        </div>
+                                    </div>
+
+                                    <div class="bloc_information_combattant">
+                                        <div class="information_combattant">
+                                            <span class="nom-information">Sens :</span>
+                                            <input type="text" class="valeur-information">
+                                        </div>
+                                    </div>
+
+                                    <div class="bloc_information_combattant">
+                                        <div class="information_combattant">
+                                            <span class="nom-information">Langages :</span>
+                                            <input type="text" class="valeur-information">
+                                        </div>
+                                    </div>
+
+                                    <div class="zone_elements_combattant">
+                                        <div class="titre_section_combattant">
+                                            <span></span>
+
+                                            <button type="button" class="bouton_ajouter_element">+</button>
+                                        </div>
+
+                                        <div class="liste_elements_combattant"
+                                            data-categorie="traitsPassifs"
+                                            data-nom-placeholder="Trait passif"
+                                            data-description-placeholder="Description du trait">
+
+                                            <div class="bloc_element_combattant">
+
+                                                <input
+                                                    type="text"
+                                                    class="nom_element_combattant"
+                                                    placeholder="Trait passif"
+                                                >
+
+                                                <textarea
+                                                    class="description_element_combattant"
+                                                    placeholder="Description du trait"
+                                                ></textarea>
+
+                                                <button type="button" class="bouton_supprimer_element">−</button>
+
+                                            </div>
+
+                                        </div>
+
+                                    </div>
+
+                                    <div class="zone_elements_combattant">
+
+                                        <div class="titre_section_combattant">
+                                            <span>RÉACTIONS</span>
+
+                                            <button type="button" class="bouton_ajouter_element">+</button>
+                                        </div>
+
+                                        <div class="liste_elements_combattant"
+                                            data-categorie="reactions"
+                                            data-nom-placeholder="Réaction"
+                                            data-description-placeholder="Description de la réaction">
+
+                                            <div class="bloc_element_combattant">
+
+                                                <input
+                                                    type="text"
+                                                    class="nom_element_combattant"
+                                                    placeholder="Réaction"
+                                                >
+
+                                                <textarea
+                                                    class="description_element_combattant"
+                                                    placeholder="Description de la réaction"
+                                                ></textarea>
+
+                                                <button type="button" class="bouton_supprimer_element">−</button>
+
+                                            </div>
+
+                                        </div>
+
+                                    </div>
+                                </div>
+
+                            </div>
+
+                            <div class="corps_combattant">
+                                <div class="contenu_corps_combattant">
+
+                                    <div class="zone_elements_combattant">
+
+                                        <div class="titre_section_combattant">
+                                            <span>ACTIONS</span>
+
+                                            <button type="button" class="bouton_ajouter_element">+</button>
+                                        </div>
+
+                                        <div class="liste_elements_combattant"
+                                            data-categorie="actions"   
+                                            data-nom-placeholder="Action"
+                                            data-description-placeholder="Description de l'action">
+
+                                            <div class="bloc_element_combattant">
+
+                                                <input
+                                                    type="text"
+                                                    class="nom_element_combattant"
+                                                    placeholder="Action"
+                                                >
+
+                                                <textarea
+                                                    class="description_element_combattant"
+                                                    placeholder="Description de l'action"
+                                                ></textarea>
+
+                                                <button type="button" class="bouton_supprimer_element">−</button>
+
+                                            </div>
+
+                                        </div>
+
+                                    </div>
+
+                                    <div class="zone_elements_combattant">
+
+                                        <div class="titre_section_combattant">
+                                            <span>COMBATTANT LÉGENDAIRE</span>
+
+                                            <button type="button" class="bouton_ajouter_element">+</button>
+                                        </div>
+
+                                        <div class="liste_elements_combattant"
+                                            data-categorie="capacitesLegendaires"
+                                            data-nom-placeholder="Capacité"
+                                            data-description-placeholder="Description de la capacité">
+
+                                            <div class="bloc_element_combattant">
+
+                                                <input
+                                                    type="text"
+                                                    class="nom_element_combattant"
+                                                    placeholder="Capacité"
+                                                >
+
+                                                <textarea
+                                                    class="description_element_combattant"
+                                                    placeholder="Description de la capacité"
+                                                ></textarea>
+
+                                                <button type="button" class="bouton_supprimer_element">−</button>
+
+                                            </div>
+
+                                        </div>
+
+                                    </div>
+
+                                    <div class="zone_elements_combattant">
+
+                                        <div class="titre_section_combattant">
+                                            <span>EFFETS RÉGIONAUX</span>
+
+                                            <button type="button" class="bouton_ajouter_element">+</button>
+                                        </div>
+
+                                        <div class="liste_elements_combattant"
+                                            data-categorie="effetsRegionaux"
+                                            data-nom-placeholder="Effet régional"
+                                            data-description-placeholder="Description de l'effet">
+
+                                            <div class="bloc_element_combattant">
+
+                                                <input
+                                                    type="text"
+                                                    class="nom_element_combattant"
+                                                    placeholder="Effet régional"
+                                                >
+
+                                                <textarea
+                                                    class="description_element_combattant"
+                                                    placeholder="Description de l'effet"
+                                                ></textarea>
+
+                                                <button type="button" class="bouton_supprimer_element">−</button>
+
+                                            </div>
+
+                                        </div>
+
+                                    </div>
+
+                                    <div class="zone_elements_combattant">
+
+                                        <div class="titre_section_combattant">
+                                            <span>ÉQUIPEMENTS</span>
+
+                                            <button type="button" class="bouton_ajouter_element">+</button>
+                                        </div>
+
+                                        <div class="liste_elements_combattant"
+                                            data-categorie="equipement"
+                                            data-nom-placeholder="Equipement / Essence"
+                                            data-description-placeholder="Description">
+
+                                            <div class="bloc_element_combattant">
+
+                                                <input
+                                                    type="text"
+                                                    class="nom_element_combattant"
+                                                    placeholder="Equipement / Essence"
+                                                >
+
+                                                <textarea
+                                                    class="description_element_combattant"
+                                                    placeholder="Description"
+                                                ></textarea>
+
+                                                <button type="button" class="bouton_supprimer_element">−</button>
+
+                                            </div>
+
+                                        </div>
+
+                                    </div>
+                                </div>
+                            </div>
+
+                        </div>
+
+
+
+
+
+                        <div class="boutons_actions_creation">
+
+                            <button type="button" class="bouton_valider_creation">
+                                ✓
+                            </button>
+
+                            <button type="button" class="bouton_annuler_creation">
+                                ✕
+                            </button>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="vue_modification_combattant">
+                        <div class="bloc_creation_combattant">
+
+                            <div class="colonne_gauche_combattant">
+                                <div class="identite_combattant">
+
+                                    <div class="portrait_combattant">
+                                        <img class="image_portrait_combattant" src="" alt="">
+
+                                        <input
+                                            type="file"
+                                            class="selection_portrait_combattant"
+                                            accept="image/*"
+                                            hidden
+                                        >
+                                    </div>
+
+                                    <div class="informations_combattant">
+
+                                        <div class="details_combattant">
+
+                                            <div class="nom_combattant">
+                                                <input type="text" class="nom-combattant" placeholder="Nom du combattant">
+                                            </div>
+
+                                            <div class="ligne_details_combattant">
+                                                <div class="taille_combattant">
+                                                    <select class="valeur-taille">
+                                                        <option value="" disabled selected>Taille</option>
+                                                        <option value="Très petite">Très petite</option>
+                                                        <option value="Petite">Petite</option>
+                                                        <option value="Moyenne">Moyenne</option>
+                                                        <option value="Grande">Grande</option>
+                                                        <option value="Très grande">Très grande</option>
+                                                        <option value="Gigantesque">Gigantesque</option>
+                                                    </select>
+                                                    <span class="separateur-details">,</span>
+                                                    <select class="valeur-type">
+                                                        <option value="" disabled selected>Type</option>
+                                                        <option value="Aberration">Aberration</option>
+                                                        <option value="Bête">Bête</option>
+                                                        <option value="Céleste">Céleste</option>
+                                                        <option value="Construction">Construction</option>
+                                                        <option value="Dragon">Dragon</option>
+                                                        <option value="Élémentaire">Élémentaire</option>
+                                                        <option value="Fée">Fée</option>
+                                                        <option value="Fiélon">Fiélon</option>
+                                                        <option value="Géant">Géant</option>
+                                                        <option value="Humanoïde">Humanoïde</option>
+                                                        <option value="Monstruosité">Monstruosité</option>
+                                                        <option value="Vase">Vase</option>
+                                                        <option value="Plante">Plante</option>
+                                                        <option value="Mort-vivant">Mort-vivant</option>
+                                                    </select>
+                                                </div>
+                                            </div>
+
+                                            <div class="ligne_details_combattant">
+                                                <div class="zone_combattant">
+                                                    <select class="valeur-zone">
+                                                        <option value="" disabled selected>Zone</option>
+                                                        <option value="Krei">Krei</option>
+                                                        <option value="Etage 1">Étage 1</option>
+                                                    </select>
+                                                    <span class="separateur-details zone"> , </span>
+                                                    <select class="valeur-sous-zone" disabled>
+                                                        <option value="" selected>Sous-zone</option>
+                                                    </select>
+                                                </div>
+                                            </div>
+
+                                        </div>
+
+                                        <div class="statistiques_combattant">
+
+                                            <div class="ligne_statistique_combattant">
+                                                <span class="nom_statistique">Classe d'armure :</span>
+                                                <input type="number" class="valeur_statistique classe_armure">
+                                            </div>
+
+                                            <div class="ligne_statistique_combattant points_vie_feuille_combattant">
+                                                <span class="nom_statistique">Points de vie :</span>
+                                                <input type="number" class="valeur_statistique points_vie_feuille_combattant actuels">
+                                                <span class="separateur-points_de_vie zone">/</span>
+                                                <input type="number" class="valeur_statistique points_vie_feuille_combattant maximale">
+                                            </div>
+
+                                            <div class="ligne_statistique_combattant ligne_vitesse_combattant">
+                                                <span class="nom_statistique">Vitesse :</span>
+
+                                                <span class="nom-vitesse">Sol</span>
+                                                <input type="number" class="valeur_vitesse vitesse-sol">
+                                                <span class="unite-vitesse">f.</span>
+
+                                                <span class="nom-vitesse">Fouille</span>
+                                                <input type="number" class="valeur_vitesse vitesse-souterraine">
+                                                <span class="unite-vitesse">f.</span>
+
+                                                <span class="nom-vitesse">Esc.</span>
+                                                <input type="number" class="valeur_vitesse vitesse-escalade">
+                                                <span class="unite-vitesse">f.</span>
+
+                                                <span class="nom-vitesse">Vol</span>
+                                                <input type="number" class="valeur_vitesse vitesse-vol">
+                                                <span class="unite-vitesse">f.</span>
+
+                                                <span class="nom-vitesse">Nage</span>
+                                                <input type="number" class="valeur_vitesse vitesse-nage">
+                                                <span class="unite-vitesse">f.</span>
+                                            </div>
+
+                                        </div>
+                                    </div>
+
+                                </div>
+
+                                <div class="bloc_caracteristiques_combattant">
+
+                                    <div class="caracteristique_combattant">
+                                        <span class="nom-caracteristique">CON</span>
+                                        <input type="number" class="valeur-caracteristique">
+                                        <span class="modificateur-caracteristique">(+0)</span>
+                                    </div>
+
+                                    <div class="caracteristique_combattant">
+                                        <span class="nom-caracteristique">FOR</span>
+                                        <input type="number" class="valeur-caracteristique">
+                                        <span class="modificateur-caracteristique">(+0)</span>
+                                    </div>
+
+                                    <div class="caracteristique_combattant">
+                                        <span class="nom-caracteristique">DEX</span>
+                                        <input type="number" class="valeur-caracteristique">
+                                        <span class="modificateur-caracteristique">(+0)</span>
+                                    </div>
+
+                                    <div class="caracteristique_combattant">
+                                        <span class="nom-caracteristique">INT</span>
+                                        <input type="number" class="valeur-caracteristique">
+                                        <span class="modificateur-caracteristique">(+0)</span>
+                                    </div>
+
+                                    <div class="caracteristique_combattant">
+                                        <span class="nom-caracteristique">CHA</span>
+                                        <input type="number" class="valeur-caracteristique">
+                                        <span class="modificateur-caracteristique">(+0)</span>
+                                    </div>
+
+                                    <div class="caracteristique_combattant">
+                                        <span class="nom-caracteristique">SAG</span>
+                                        <input type="number" class="valeur-caracteristique">
+                                        <span class="modificateur-caracteristique">(+0)</span>
+                                    </div>
+
+                                </div>
+
+                                <div class="contenu_gauche_combattant">
+
+                                    <div class="bloc_information_combattant">
+                                        <div class="information_combattant">
+                                            <span class="nom-information">Jets de sauvegarde :</span>
+                                            <input type="text" class="valeur-information">
+                                        </div>
+                                    </div>
+
+                                    <div class="bloc_information_combattant">
+                                        <div class="information_combattant">
+                                            <span class="nom-information">Compétences :</span>
+                                            <input type="text" class="valeur-information">
+                                        </div>
+                                    </div>
+
+                                    <div class="bloc_information_combattant">
+                                        <div class="information_combattant">
+                                            <span class="nom-information">Vulnérabilités :</span>
+                                            <input type="text" class="valeur-information">
+                                        </div>
+                                    </div>
+
+                                    <div class="bloc_information_combattant">
+                                        <div class="information_combattant">
+                                            <span class="nom-information">Résistance :</span>
+                                            <input type="text" class="valeur-information">
+                                        </div>
+                                    </div>
+
+                                    <div class="bloc_information_combattant">
+                                        <div class="information_combattant">
+                                            <span class="nom-information">Immunités :</span>
+                                            <input type="text" class="valeur-information">
+                                        </div>
+                                    </div>
+
+                                    <div class="bloc_information_combattant">
+                                        <div class="information_combattant">
+                                            <span class="nom-information">Sens :</span>
+                                            <input type="text" class="valeur-information">
+                                        </div>
+                                    </div>
+
+                                    <div class="bloc_information_combattant">
+                                        <div class="information_combattant">
+                                            <span class="nom-information">Langages :</span>
+                                            <input type="text" class="valeur-information">
+                                        </div>
+                                    </div>
+
+                                    <div class="zone_elements_combattant">
+                                        <div class="titre_section_combattant">
+                                            <span></span>
+
+                                            <button type="button" class="bouton_ajouter_element">+</button>
+                                        </div>
+
+                                        <div class="liste_elements_combattant"
+                                            data-categorie="traitsPassifs"
+                                            data-nom-placeholder="Trait passif"
+                                            data-description-placeholder="Description du trait">
+
+                                            <div class="bloc_element_combattant">
+
+                                                <input
+                                                    type="text"
+                                                    class="nom_element_combattant"
+                                                    placeholder="Trait passif"
+                                                >
+
+                                                <textarea
+                                                    class="description_element_combattant"
+                                                    placeholder="Description du trait"
+                                                ></textarea>
+
+                                                <button type="button" class="bouton_supprimer_element">−</button>
+
+                                            </div>
+
+                                        </div>
+
+                                    </div>
+
+                                    <div class="zone_elements_combattant">
+
+                                        <div class="titre_section_combattant">
+                                            <span>RÉACTIONS</span>
+
+                                            <button type="button" class="bouton_ajouter_element">+</button>
+                                        </div>
+
+                                        <div class="liste_elements_combattant"
+                                            data-categorie="reactions"
+                                            data-nom-placeholder="Réaction"
+                                            data-description-placeholder="Description de la réaction">
+
+                                            <div class="bloc_element_combattant">
+
+                                                <input
+                                                    type="text"
+                                                    class="nom_element_combattant"
+                                                    placeholder="Réaction"
+                                                >
+
+                                                <textarea
+                                                    class="description_element_combattant"
+                                                    placeholder="Description de la réaction"
+                                                ></textarea>
+
+                                                <button type="button" class="bouton_supprimer_element">−</button>
+
+                                            </div>
+
+                                        </div>
+
+                                    </div>
+                                </div>
+
+                            </div>
+
+                            <div class="corps_combattant">
+                                <div class="contenu_corps_combattant">
+
+                                    <div class="zone_elements_combattant">
+
+                                        <div class="titre_section_combattant">
+                                            <span>ACTIONS</span>
+
+                                            <button type="button" class="bouton_ajouter_element">+</button>
+                                        </div>
+
+                                        <div class="liste_elements_combattant"
+                                            data-categorie="actions"   
+                                            data-nom-placeholder="Action"
+                                            data-description-placeholder="Description de l'action">
+
+                                            <div class="bloc_element_combattant">
+
+                                                <input
+                                                    type="text"
+                                                    class="nom_element_combattant"
+                                                    placeholder="Action"
+                                                >
+
+                                                <textarea
+                                                    class="description_element_combattant"
+                                                    placeholder="Description de l'action"
+                                                ></textarea>
+
+                                                <button type="button" class="bouton_supprimer_element">−</button>
+
+                                            </div>
+
+                                        </div>
+
+                                    </div>
+
+                                    <div class="zone_elements_combattant">
+
+                                        <div class="titre_section_combattant">
+                                            <span>COMBATTANT LÉGENDAIRE</span>
+
+                                            <button type="button" class="bouton_ajouter_element">+</button>
+                                        </div>
+
+                                        <div class="liste_elements_combattant"
+                                            data-categorie="capacitesLegendaires"
+                                            data-nom-placeholder="Capacité"
+                                            data-description-placeholder="Description de la capacité">
+
+                                            <div class="bloc_element_combattant">
+
+                                                <input
+                                                    type="text"
+                                                    class="nom_element_combattant"
+                                                    placeholder="Capacité"
+                                                >
+
+                                                <textarea
+                                                    class="description_element_combattant"
+                                                    placeholder="Description de la capacité"
+                                                ></textarea>
+
+                                                <button type="button" class="bouton_supprimer_element">−</button>
+
+                                            </div>
+
+                                        </div>
+
+                                    </div>
+
+                                    <div class="zone_elements_combattant">
+
+                                        <div class="titre_section_combattant">
+                                            <span>EFFETS RÉGIONAUX</span>
+
+                                            <button type="button" class="bouton_ajouter_element">+</button>
+                                        </div>
+
+                                        <div class="liste_elements_combattant"
+                                            data-categorie="effetsRegionaux"
+                                            data-nom-placeholder="Effet régional"
+                                            data-description-placeholder="Description de l'effet">
+
+                                            <div class="bloc_element_combattant">
+
+                                                <input
+                                                    type="text"
+                                                    class="nom_element_combattant"
+                                                    placeholder="Effet régional"
+                                                >
+
+                                                <textarea
+                                                    class="description_element_combattant"
+                                                    placeholder="Description de l'effet"
+                                                ></textarea>
+
+                                                <button type="button" class="bouton_supprimer_element">−</button>
+
+                                            </div>
+
+                                        </div>
+
+                                    </div>
+
+                                    <div class="zone_elements_combattant">
+
+                                        <div class="titre_section_combattant">
+                                            <span>ÉQUIPEMENTS</span>
+
+                                            <button type="button" class="bouton_ajouter_element">+</button>
+                                        </div>
+
+                                        <div class="liste_elements_combattant"
+                                            data-categorie="equipement"
+                                            data-nom-placeholder="Equipement / Essence"
+                                            data-description-placeholder="Description">
+
+                                            <div class="bloc_element_combattant">
+
+                                                <input
+                                                    type="text"
+                                                    class="nom_element_combattant"
+                                                    placeholder="Equipement / Essence"
+                                                >
+
+                                                <textarea
+                                                    class="description_element_combattant"
+                                                    placeholder="Description"
+                                                ></textarea>
+
+                                                <button type="button" class="bouton_supprimer_element">−</button>
+
+                                            </div>
+
+                                        </div>
+
+                                    </div>
+                                </div>
+                            </div>
+
+                        </div>
+
+                        <div class="boutons_actions_creation">
+
+                            <button type="button" class="bouton_valider_modification">
+                                ✓
+                            </button>
+
+                            <button type="button" class="bouton_annuler_modification">
+                                ✕
+                            </button>
+
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+
+        <div class = "conteneur_zones_5_10">
+            <section class="zone_5">
+                    <div class="bloc_historique_jets">
+
+                        <div class="historique_resultats_jets">
+                        </div>
+
+                        <div class="conteneur_saisie_jet">
+                            <input
+                                type="text"
+                                class="saisie_jet"
+                                placeholder="Ex. 1d20+5"
+                            >
+
+                            <button type="button" class="bouton_lancer_jet">
+                                <i class="fa-solid fa-dice-d20"></i>
+                            </button>
+                        </div>
+
+                    </div>
+                <button type="button" class="bouton_tour_suivant">
+                    TOUR SUIVANT
+                </button>
+
+            </section>
+
+            <section class="zone_6">
+                <div class="bloc_jet_sauvegarde">
+                    <h2 class="titre_jet_sauvegarde">JET DE SAUV.</h2>
+                        <div class="conteneur_carac_jet_sauvegarde">
+                            <button type="button" class="bouton_jet_sauvegarde" data-carac-sauvegarde="CON" title="Constitution">CON</button>
+                            <button type="button" class="bouton_jet_sauvegarde" data-carac-sauvegarde="FOR" title="Force">FOR</button>
+                            <button type="button" class="bouton_jet_sauvegarde" data-carac-sauvegarde="DEX" title="Dextérité">DEX</button>        
+                            <button type="button" class="bouton_jet_sauvegarde" data-carac-sauvegarde="INT" title="Intelligence">INT</button>
+                            <button type="button" class="bouton_jet_sauvegarde" data-carac-sauvegarde="CHA" title="Charisme">CHA</button>
+                            <button type="button" class="bouton_jet_sauvegarde" data-carac-sauvegarde="SAG" title="Sagesse">SAG</button>
+                        </div>
+                </div>
+            </section>
+
+            <section class="zone_7">        
+                <div class="bloc_degats_soins">
+                    <h2 class="titre_degats_soins">DÉGÂTS / SOINS</h2>
+                        <div class="conteneur_valeur_degats">
+                            <button type="button" class="bouton_valeur_degats"><</button>
+                            <input
+                                type="number"
+                                class="champ_valeur_degats"
+                                value="0"
+                                min="0"
+                            >
+                            <button type="button" class="bouton_valeur_degats">></button>
+                                <div class="conteneur_modes_degats">
+                                    <button type="button" class="bouton_mode_degats" title="Dégâts">D</button>
+                                    <button type="button" class="bouton_mode_degats" title="Soins">S</button>
+                                </div>
+                        </div>
+                </div>
+                <div class="connecteur">
+                </div>
+                <div class="bloc_type_elementaire">
+                    <section class="sous_conteneur_elementaire">
+                        <button type="button" class="bouton_type_elementaire" data-type-degat="tranchant" title="Tranchant">
+                            <img src="image_type_coup/tranchant.svg" alt="Dégâts tranchants">
+                        </button>
+                    </section>
+                    <section class="sous_conteneur_elementaire">
+                        <button type="button" class="bouton_type_elementaire" data-type-degat="contondant" title="Contondant">
+                            <img src="image_type_coup/contondant.svg" alt="Dégâts contondants">
+                        </button>
+                    </section>
+                    <section class="sous_conteneur_elementaire">
+                        <button type="button" class="bouton_type_elementaire" data-type-degat="perforant" title="Perforant">
+                            <img src="image_type_coup/perforant.svg" alt="Dégâts perforants">
+                        </button>
+                    </section>
+                    <section class="sous_conteneur_elementaire">
+                        <button type="button" class="bouton_type_elementaire" data-type-degat="force" title="Force">
+                            <img src="image_type_coup/force.svg" alt="Dégâts de force">
+                        </button>
+                    </section>
+                    <section class="sous_conteneur_elementaire">
+                        <button type="button" class="bouton_type_elementaire" data-type-degat="radiant" title="Radiant">
+                            <img src="image_type_coup/radiant.svg" alt="Dégâts radiants">
+                        </button>
+                    </section>
+                    <section class="sous_conteneur_elementaire">
+                        <button type="button" class="bouton_type_elementaire" data-type-degat="necrotique" title="Nécrotique">
+                            <img src="image_type_coup/necrotique.svg" alt="Dégâts nécrotiques">
+                        </button>
+                    </section>
+                    <section class="sous_conteneur_elementaire">
+                        <button type="button" class="bouton_type_elementaire" data-type-degat="poison" title="Poison">
+                            <img src="image_type_coup/poison.svg" alt="Dégâts de poison">
+                        </button>
+                    </section>
+                    <section class="sous_conteneur_elementaire">
+                        <button type="button" class="bouton_type_elementaire" data-type-degat="acide" title="Acide">
+                            <img src="image_type_coup/acide.svg" alt="Dégâts d'acide">
+                        </button>
+                    </section>
+                    <section class="sous_conteneur_elementaire">
+                        <button type="button" class="bouton_type_elementaire" data-type-degat="froid" title="Froid">
+                            <img src="image_type_coup/froid.svg" alt="Dégâts de froid">
+                        </button>
+                    </section>
+                    <section class="sous_conteneur_elementaire">
+                        <button type="button" class="bouton_type_elementaire" data-type-degat="feu" title="Feu">
+                            <img src="image_type_coup/feu.svg" alt="Dégâts de feu">
+                        </button>
+                    </section>
+                    <section class="sous_conteneur_elementaire">
+                        <button type="button" class="bouton_type_elementaire" data-type-degat="foudre" title="Foudre">
+                            <img src="image_type_coup/foudre.svg" alt="Dégâts de foudre">
+                        </button>
+                    </section>
+                    <section class="sous_conteneur_elementaire">
+                        <button type="button" class="bouton_type_elementaire" data-type-degat="tonnerre" title="Tonnerre">
+                            <img src="image_type_coup/tonnerre.svg" alt="Dégâts de tonnerre">
+                        </button>
+                    </section>
+                    <section class="sous_conteneur_elementaire">
+                        <button type="button" class="bouton_type_elementaire" data-type-degat="psychique" title="Psychique">
+                            <img src="image_type_coup/psychique.svg" alt="Dégâts psychique">
+                        </button>
+                    </section>
+                    <section class="sous_conteneur_elementaire">
+                        <button type="button" class="bouton_annuler_type" title="Annuler">
+                            <svg
+                                class="fleche-annuler"
+                                viewBox="0 0 24 24"
+                                xmlns="http://www.w3.org/2000/svg"
+                                aria-hidden="true"
+                            >
+                                <path d="M9 14L4 9L9 4" />
+                                <path d="M4 9H14.5A5.5 5.5 0 0 1 20 14.5V15A5 5 0 0 1 15 20H11" />
+                            </svg>
+                        </button>
+                    </section>
+                </div>
+            </section>
+
+            <section class="zone_8">
+                <button type="button" class="bouton-sauvegarder" title="Sauvegarder la fiche">
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                        <path d="M19 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11l5 5v11a2 2 0 0 1-2 2Z"/>
+                        <path d="M17 21v-8H7v8"/>
+                        <path d="M7 3v5h8"/>
+                    </svg>
+                </button>        
+            </section>
+                
+            <section class="zone_9">
+                <button type="button" class="bouton-charger" title="Charger une fiche">
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                        <path d="M3 19V5a2 2 0 0 1 2-2h5l2 3h7a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2Z"/>
+                        <path d="M12 11v7"/>
+                        <path d="m9 15 3 3 3-3"/>
+                    </svg>
+                </button>
+                <input
+                    type="file"
+                    id="fichier-sauvegarde"
+                    accept=".json,application/json"
+                    hidden
+                >
+            </section>
+
+            <section class="zone_10">
+                <button type="button" class="bouton-discord">
+                    <img
+                        src="image_fonctionnalites/discord.svg"
+                        alt="Discord"
+                    >
+                    <span class="statut-discord">OFF</span>
+                </button>
+
+                <!-- Fenêtre de connexion Discord -->
+                <dialog id="fenetre-discord">
+
+                    <div class="entete-fenetre-discord">
+
+                        <h3>Connexion Discord</h3>
+
+                        <button
+                            type="button"
+                            id="fermer-fenetre-discord"
+                        >
+                            ×
+                        </button>
+
+                    </div>
+
+                    <div class="contenu-fenetre-discord">
+
+                        <label for="webhook-discord">
+                            URL du webhook Discord
+                        </label>
+
+                        <input
+                            type="url"
+                            id="webhook-discord"
+                            placeholder="https://discord.com/api/webhooks/..."
+                        >
+
+                    </div>
+
+                    <!-- Activation de la connexion Discord -->
+                    <div class="actions-fenetre-discord">
+
+                        <button type="button" id="bouton-connexion-discord">
+                            Activer Discord
+                        </button>
+                        
+                        <button type="button" id="bouton-test-discord">
+                            Test
+                        </button>
+                    </div>
+                </dialog>
+            </section>
+        </div>
+    </main>
+</body>
+
+
+<script src="donnees_combattants.js"></script>
+<script src="vue_combat.js"></script>
+<script src="jets_combats.js"></script>
+<script src="webhook.js"></script>
